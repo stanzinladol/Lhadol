@@ -1,1 +1,2 @@
 My first project
+New feature added
